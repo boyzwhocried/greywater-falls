@@ -1,0 +1,45 @@
+{
+  "day": 124,
+  "dateline": "Friday, February the 6th",
+  "weather": "Cold, 22°F, fog off the water that did not burn off by noon",
+  "stage": 2,
+  "lead": {
+    "headline": "Russ and Hank Keep the Watch, See Nothing, and Wake to Find Their Own Losses on the Step",
+    "byline": "By Wren Aldercott",
+    "body": "Russ Dunmore and Hank Mossley sat on the Pell Road verge from ten last night until first light, by Russ's own account, without once taking their eyes off the green house step. Hank brought the thermos he promised and a notebook he filled with nothing. Neither man saw Mrs. Vance come out. Neither saw the plate go empty or come back. At 4 a.m., by Russ's log, the porch light was on and then was not, and that is the whole of what the watch recorded.\n\nThe plate that greeted Mrs. Vance this morning held two objects, not one. Russ's own compass, the exact twin of the one his father carried and lost off the dock the year before Russ was born, sat beside a small tin soldier Hank swears was his, left in the yard of a house he hasn't lived in since 1974. Both men stood on the step a long moment before either picked anything up. Russ, by Toby Fern's account, said only, \"That's mine,\" twice, the second time quieter.\n\nThe watch had changed nothing about what came back. It changed, for the first time, who it came back to. Mrs. Vance said nothing beyond confirming the two items were there when she opened the door, and took her folded paper square back inside unread, same as every morning since Tuesday. Doreen, reached at the bakery, said only that she hoped the men had learned what watching gets you. Gerald, told of it at the counter, set his cup down without drinking and said it was no longer a question of manners."
+  },
+  "briefs": [
+    {
+      "headline": "LAKE WATCH, Day 124",
+      "body": "Level steady at 60, stage 2. Water 39°F, clarity high enough to see the dock pilings from the shore path. Sign still reads 7. Returned: four, gathered at dusk as usual, facing the deep water."
+    },
+    {
+      "headline": "Toby Logs Entries Sixteen and Seventeen, Owner Known Before the Object Arrived",
+      "body": "For the first time, Toby's OWNER column was filled in before the OBJECT line: both men had named what they'd lost before the step produced it. He has started a fourth column, headed simply WATCHED, with a single checkmark."
+    },
+    {
+      "headline": "Hank Reopens the Shop, Tin Soldier on the Register",
+      "body": "Mossley Hardware opened on time. The soldier sits by the till where customers can see it. Hank declined to say whether he's selling it, giving it away, or keeping it."
+    }
+  ],
+  "classifieds": [
+    "LOST: one night's certainty that watching proves anything. Last seen Pell Road, 4 a.m. No reward offered.",
+    "FOR SALE: one thermos, barely used, by a man who no longer trusts what he saw through it. Inquire Mossley Hardware.",
+    "WANTED: someone to tell Mrs. Vance it isn't about her plate anymore. Apply in person, carefully."
+  ],
+  "record": [
+    "Births: none. Deaths: none. Returned objects to date: seventeen.",
+    "Town meeting: none scheduled. Agnes Crewe's porch chairs: still out."
+  ],
+  "letters": [
+    {
+      "from": "Russ Dunmore, Constable",
+      "body": "I watched all night and saw nothing, and then I saw my father's compass on a step I never took my eyes off. I don't have a theory. I have a compass. Hank can vouch for both."
+    },
+    {
+      "from": "Marigold Vance, The Kettle",
+      "body": "Gerald told me a watch changes what's being watched. I think he's half right. It didn't change the step. It changed the men. I served them both the same eggs this morning and neither one finished."
+    }
+  ],
+  "editorNote": "This editor has covered this step for fourteen days running and will say, once, that last night was the first time the sequence answered the watchers rather than the watched."
+}
