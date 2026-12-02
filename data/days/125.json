@@ -1,0 +1,45 @@
+{
+  "day": 125,
+  "dateline": "Saturday, February the 7th",
+  "weather": "Cold, 19°F, the fog finally lifted by mid-morning for the first time in a week",
+  "stage": 2,
+  "lead": {
+    "headline": "Mrs. Vance Opens the Square, and Names What She Has Been Asking For",
+    "byline": "By Wren Aldercott",
+    "body": "Marigold Vance opened the folded paper square on her own kitchen table Friday night, with Doreen Halloway and no one else present, and found it was not an answer at all. It was a copy of her own handwriting. Mrs. Vance confirmed this morning what Doreen had already told two people before breakfast: that every square returned to her since Tuesday has held the same note, written fresh each time in her own hand though she has not written it since she was a young woman, asking that the town's lost things be given back.\n\nMrs. Vance said she began leaving the note under the pie decades ago, folded so small it looked like nothing, after her own mother went into the lake and did not come back changed the way Agnes's sister did. She has asked every night since. She said she stopped expecting an answer years before most of the town now arguing about her step was born, and that the compass and the shoe and the soldier were never meant for Russ or Hank or Gerald specifically; they were what the asking finally turned up, offered to whoever the lake decided had the standing to receive them.\n\nThe town's dispute collapses and does not resolve. Russ, told the note was older than his own grief, said nothing at the counter for a long minute. Doreen, who sat with Mrs. Vance through the telling, said only that she was glad someone had finally been doing the asking, since the rest of the town had spent two weeks doing only the arguing. Mrs. Vance set a new square out last night, in the same hand, asking the same thing. The plate this morning was empty. Toby logged it as entry eighteen, OBJECT: none, ASKED: yes, and did not know what column to put it in."
+  },
+  "briefs": [
+    {
+      "headline": "LAKE WATCH, Day 125",
+      "body": "Level steady at 60, stage 2. Water 39°F, clear to the bottom at the dock for the first time since autumn. Sign still reads 7. No returned sighted at dusk; Toby notes this is the first dusk in six days without one at the shore."
+    },
+    {
+      "headline": "Gerald Files a Report With No Recommendation",
+      "body": "Gerald Pith brought his waterline notebook to the Gazette office unprompted and asked Wren to print the raw numbers without his usual commentary. 'Let them read it without me telling them what it means,' he said. The numbers show the rise has not slowed."
+    },
+    {
+      "headline": "Toby's Ledger Gets a Fifth Column",
+      "body": "Toby Fern has added ASKED to his log beside OBJECT, OWNER, and WATCHED, and says he intends to go back through all eighteen entries to see which were ever truly ambiguous at all."
+    }
+  ],
+  "classifieds": [
+    "FOR SALE: one thermos, barely used, one careful owner. Inquire Hank Mossley, no questions about why he's selling it.",
+    "LOST: the town's certainty about whose grief the lake answers to. Reward: none offered, none expected.",
+    "WANTED: a second chair at Mrs. Vance's kitchen table, Thursdays, for anyone willing to sit and not argue."
+  ],
+  "record": [
+    "Births: none. Deaths: none. Objects returned to date: eighteen, one unconfirmed.",
+    "Town meeting attendance, cumulative: forty-one seats filled across four meetings, no votes taken."
+  ],
+  "letters": [
+    {
+      "from": "Russ Dunmore, Constable",
+      "body": "I want it on record I was wrong about what I was watching for, not about watching. My father's compass came back regardless of who asked. That doesn't make the asking nothing. It makes it older than me, which is a thing I'm still getting used to being told."
+    },
+    {
+      "from": "Doreen Halloway, Mayor",
+      "body": "Now. I am not going to pretend I enjoyed being right that Mrs. Vance deserved better than a stakeout. I will only say the woman has been doing this town's grieving for it for forty years without being asked, and the least we owe her is to stop deciding what she should or shouldn't put on her own step."
+    }
+  ],
+  "editorNote": "A correction to eighteen days of my own reporting: I have been writing as though the step answered the watchers. It answered the asking. The watchers only happened to be standing close enough to receive it. I regret the distinction took this long to print."
+}

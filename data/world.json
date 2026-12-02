@@ -5,8 +5,8 @@
   "founded": 1887,
   "population": 9,
   "season": "Early winter",
-  "dayNumber": 124,
-  "weather": "Cold, 22°F, fog off the water that did not burn off by noon",
+  "dayNumber": 125,
+  "weather": "Cold, 19°F, the fog finally lifted by mid-morning for the first time in a week",
   "undercurrent": {
     "level": 60,
     "stage": 2,
@@ -21,7 +21,7 @@
   "season_arc": {
     "number": 5,
     "premise": "Mrs. Vance has left pie on the step of the green house every night for longer than anyone can say, and every morning it is gone, plate washed and returned. This winter, for the first time, the plate comes back with something on it that wasn't there before: a second, smaller plate, set as if in answer, with a slice already cut and waiting for her. Now the step has begun returning the town's own lost things.",
-    "day_in_season": 15,
+    "day_in_season": 16,
     "target_length": 32,
     "next_premise": "",
     "outline": [
