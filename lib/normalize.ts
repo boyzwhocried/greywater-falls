@@ -39,6 +39,13 @@ function parseMaybe(value: unknown): unknown {
   return value;
 }
 
+// Observed 2026-12-05 (day 126): a classified came back as {text} instead of a string,
+// which React cannot render, so the whole deploy failed at prerender.
+function flattenText(item: unknown): unknown {
+  const text = (item as { text?: unknown } | null)?.text;
+  return typeof text === "string" ? text : item;
+}
+
 export function isValidEdition(edition: unknown): boolean {
   const e = edition as PublishedDay["edition"] | undefined | null;
   return !!e && typeof e === "object" && !!e.lead?.headline && !!e.lead.body && Array.isArray(e.briefs);
@@ -55,6 +62,15 @@ export function normalizePublishedDay(input: unknown): PublishedDay {
   if (ed && typeof ed === "object" && ed.edition && typeof ed.edition === "object") {
     const inner = normalizePublishedDay(ed) as unknown as Record<string, unknown>;
     for (const [k, v] of Object.entries(inner)) if (!(k in out) || k === "edition") out[k] = v;
+  }
+  const edition = out.edition as Record<string, unknown> | undefined;
+  if (edition && typeof edition === "object") {
+    const fixed = { ...edition };
+    for (const k of ["classifieds", "record"]) {
+      const list = fixed[k];
+      if (Array.isArray(list)) fixed[k] = list.map(flattenText);
+    }
+    out.edition = fixed;
   }
   return out as unknown as PublishedDay;
 }

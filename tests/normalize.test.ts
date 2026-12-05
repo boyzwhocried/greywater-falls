@@ -72,3 +72,11 @@ test("a valid-JSON but wrong-shaped edition string stays invalid", () => {
   const out = normalizePublishedDay({ edition: JSON.stringify({ lead: "just a string" }) });
   assert.equal(isValidEdition(out.edition), false);
 });
+
+test("{text} items in classifieds and record are flattened to strings (day 126 build failure)", () => {
+  const out = normalizePublishedDay({
+    edition: { ...edition, classifieds: [{ text: "FOUND: a button" }, "LOST: a hat"], record: [{ text: "Births: none." }] },
+  });
+  assert.deepEqual(out.edition.classifieds, ["FOUND: a button", "LOST: a hat"]);
+  assert.deepEqual(out.edition.record, ["Births: none."]);
+});
