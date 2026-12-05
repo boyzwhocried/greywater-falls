@@ -5,13 +5,13 @@
   "founded": 1887,
   "population": 9,
   "season": "Early winter",
-  "dayNumber": 125,
-  "weather": "Cold, 19°F, the fog finally lifted by mid-morning for the first time in a week",
+  "dayNumber": 126,
+  "weather": "Cold, 22°F, light snow after midnight, gone by breakfast",
   "undercurrent": {
-    "level": 60,
+    "level": 58,
     "stage": 2,
-    "phenomenon": "The watch produced no sighting but did produce a reversal: the two men who kept it woke to find their own private losses on the step, proof the sequence answers the watchers rather than the watched, and the town has no framework yet for what that means about Mrs. Vance's unread square.",
-    "note": "Russ's conviction has just taken its first real hit, not from being wrong about the stakeout mattering, but from being right in a way he didn't want: the step answered him personally. Mrs. Vance's paper square is now the only unresolved mystery left standing once the watch question collapses, and she still has not opened it. One more object, or one more refusal, and the square becomes the only thing left to argue about."
+    "phenomenon": "The sequence has begun responding to offerings as well as to Mrs. Vance's asking: Russ left a recovered object rather than waiting for one, and it vanished, the first clean reversal of the pattern's direction.",
+    "note": "The town is edging toward treating the step as a two-way exchange rather than a one-way return, which Doreen half-welcomes and half-fears, since a door that takes gifts is a door that can be asked for more than lost shoes."
   },
   "editor": {
     "slug": "wren-aldercott",
@@ -21,7 +21,7 @@
   "season_arc": {
     "number": 5,
     "premise": "Mrs. Vance has left pie on the step of the green house every night for longer than anyone can say, and every morning it is gone, plate washed and returned. This winter, for the first time, the plate comes back with something on it that wasn't there before: a second, smaller plate, set as if in answer, with a slice already cut and waiting for her. Now the step has begun returning the town's own lost things.",
-    "day_in_season": 16,
+    "day_in_season": 17,
     "target_length": 32,
     "next_premise": "",
     "outline": [

@@ -1,0 +1,48 @@
+{
+  "day": 126,
+  "dateline": "Sunday, February the 8th",
+  "weather": "Cold, 22°F, light snow after midnight, gone by breakfast",
+  "stage": 2,
+  "lead": {
+    "headline": "Russ Leaves the Compass Back, and the Step Takes It",
+    "byline": "By Wren Aldercott",
+    "body": "Russ Dunmore set his father's recovered compass on the green house step Saturday night, face up, beside Mrs. Vance's pie, and told no one beforehand except Hank, who came along to watch but not to touch anything. By morning the compass was gone. The pie plate held nothing but crumbs, licked clean as a dog's bowl, with no folded square and no object in return.\n\nMrs. Vance, informed over coffee, said this was the first thing that had happened on her step in decades that felt like an answer rather than an echo. She has spent thirty years receiving copies of her own request; Saturday, for the first time, something she offered was simply taken. She did not call it gratitude. She called it, carefully, 'the first time it's felt like a conversation instead of a letter read back to me.'\n\nRuss would not say why he gave the compass up rather than keeping it, only that holding it these two weeks had started to feel like holding evidence against himself, and he wanted to see what happened if, for once, he answered instead of waited. Toby logged it as entry nineteen under a new column, GIVEN, beside the WATCHED column he opened Thursday. He has not yet worked out what to write when something is given and the ledger has no owner left to name."
+  },
+  "briefs": [
+    {
+      "headline": "LAKE WATCH, Day 126",
+      "body": "Level steady, temperature 34°F at the dock, water clear to the second rung. The welcome sign still reads 7. Returned count unchanged at four, gathered at dusk facing the deep water, humming low."
+    },
+    {
+      "headline": "Philippa Crane, Accounted For",
+      "body": "Marigold Vance mentioned over the counter Sunday morning that Philippa Crane, the library's former cataloguer, wrote some months back to say she'd taken a post with a county archive three towns over and simply never found cause to return. The Gazette considers the matter closed."
+    },
+    {
+      "headline": "Gerald Files a Recommendation",
+      "body": "For the first time this season, Gerald Pith's waterline report included an actual recommendation rather than a flat log of numbers: that the town consider what it might choose to leave at the step, deliberately, rather than waiting to see what turns up uninvited."
+    }
+  ],
+  "classifieds": [
+    {
+      "text": "FOUND: one brass button, returned to its rightful pocket. No longer seeking owner. — G. Pith"
+    },
+    "LOST: appetite for argument, somewhere between Thursday's meeting and this morning's coffee. Reward if found. — Anonymous, Kettle regular",
+    "WANTED: folding chairs, six, for a gathering not yet called but likely. — D. Halloway",
+    "FOR SALE: one slightly used birdfeeder, barely touched by birds. Ask for Russ."
+  ],
+  "record": [
+    "Births: none. Deaths: none. Returned this week: four (unchanged).",
+    "Marriages: none. Pies baked: one nightly, without fail, as always."
+  ],
+  "letters": [
+    {
+      "from": "Russ Dunmore",
+      "body": "I kept that compass two weeks like it was mine to keep, and every morning it sat heavier. I don't have a tidy reason for giving it back except that holding onto what the lake hands you starts to feel like theft after a while, even when nobody's filed a complaint. Mrs. Vance never asked me to give it back. I'm not sure why that made it easier."
+    },
+    {
+      "from": "Marigold Vance",
+      "body": "Philippa used to say a library card tells you more about a person than their taxes do. She's cataloguing somewhere with better light than we had for her, and I don't think she's owed an apology for leaving quietly. Some people just finish one thing and start another. It doesn't have to be a mystery every time."
+    }
+  ],
+  "editorNote": "This editor notes, for the record, that Russ's compass is the first object this sequence has taken rather than given, and that the town has not yet decided whether that makes the step more trustworthy or less."
+}

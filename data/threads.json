@@ -19,7 +19,7 @@
     "id": "answer-plate",
     "text": "Who or what leaves the answer plates, the napkin and the objects for Mrs. Vance on the green house step.",
     "opened_day": 110,
-    "last_touched": 124,
+    "last_touched": 126,
     "status": "advanced",
     "payoff_by": 140,
     "notes": [
@@ -31,7 +31,8 @@
       "Day 121: Day 121: Mrs. Vance withheld the plate entirely for the first time, raising the question of whether the sequence depends on her continuing to offer, not just on the town's behavior.",
       "Day 122: Day 122: Mrs. Vance reset the plate unprompted and received a folded paper square in return, the first answer-object withheld from public view, suggesting the sequence may now be speaking to her alone rather than through her to the town.",
       "Day 123: Day 123: Mrs. Vance's folded paper square remains unopened and unread aloud even through a meeting that argued directly about the step; the fuse moved sideways instead of forward.",
-      "Day 124: Day 124: the overnight watch produced no sighting but a reversal: the watchers' own lost things appeared, proving the sequence responds to who is paying attention rather than simply to Mrs. Vance's pie."
+      "Day 124: Day 124: the overnight watch produced no sighting but a reversal: the watchers' own lost things appeared, proving the sequence responds to who is paying attention rather than simply to Mrs. Vance's pie.",
+      "Day 126: Day 126: Russ left his returned compass on the step overnight as an offering rather than keeping it; by morning it was gone and the plate was merely eaten clean, the first object the sequence has taken rather than given, suggesting the asking runs both directions."
     ]
   },
   {
@@ -46,9 +47,12 @@
     "id": "philippa-crane",
     "text": "Where did Philippa Crane, the old library cataloguer, go, and why was her own letter delivered before she arrived?",
     "opened_day": 17,
-    "last_touched": 39,
-    "status": "open",
-    "payoff_by": 125
+    "last_touched": 126,
+    "status": "resolved",
+    "payoff_by": 125,
+    "notes": [
+      "Day 126: Marigold mentions over coffee that Philippa Crane wrote once from three towns over to say she'd taken a cataloguing post at a county archive and simply never found a reason to come back; the Gazette prints it as settled, unremarkable fact, closing the question without drama."
+    ]
   },
   {
     "id": "unarrived-addressees",
@@ -70,7 +74,7 @@
     "id": "gives-back-in-spring",
     "text": "Agnes's law: the lake takes in the autumn and gives back in the spring. What exactly will it give back this spring, and what has it taken that the town has not yet counted?",
     "opened_day": 6,
-    "last_touched": 124,
+    "last_touched": 126,
     "status": "advanced",
     "payoff_by": 180,
     "notes": [
@@ -79,7 +83,8 @@
       "Day 118: Day 118: A compass lost in the lake itself, not merely misplaced, returns via the green house step, tightening the link between Agnes's law and the step's deliveries.",
       "Day 119: Day 119: Russ's brother's shoe, the oldest grief returned yet, suggests the lake's ledger of the uncounted runs back decades before this season's objects began, not just within it.",
       "Day 123: Day 123: the town's quarrel over watching versus trusting hardened into two named factions with no vote, deepening the question of what accommodation will cost before spring.",
-      "Day 124: Day 124: the lake's return has started answering specific watchers rather than the town generally, narrowing what 'giving back' might mean come spring."
+      "Day 124: Day 124: the lake's return has started answering specific watchers rather than the town generally, narrowing what 'giving back' might mean come spring.",
+      "Day 126: Day 126: Mrs. Vance states an empty, licked-clean plate after a true gift is itself the first answer she recognizes as answering her and not merely echoing her, narrowing what 'giving back' might mean toward reciprocity rather than return."
     ]
   }
 ]
