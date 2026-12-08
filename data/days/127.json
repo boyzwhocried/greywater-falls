@@ -1,0 +1,44 @@
+{
+  "day": 127,
+  "dateline": "Monday, February the 9th",
+  "weather": "Cold, 19°F, fog off the water by mid-morning",
+  "stage": 3,
+  "lead": {
+    "headline": "Russ and Hank Wake to Find Their Own Losses Returned",
+    "byline": "By Wren Aldercott",
+    "body": "Russ Dunmore and Hank Mossley kept the green house step a second night, this time by Mrs. Vance's own invitation rather than against her wishes, agreeing beforehand to watch only, touch nothing, and say so afterward whatever happened. Nothing happened. Both men swear to it: no sound, no light on the water, no shape at the step between midnight and five. Hank dozed twice. Russ did not, and says that makes it worse, not better.\n\nAt dawn the plate held pie, eaten clean, and beside it two objects neither man had offered the night before. Hank's was a brass shop key he lost off Main Street eleven years ago and never replaced the lock for, out of what he now admits was superstition. Russ's was a photograph of his father standing at the lake's edge, taken the summer before the drowning, which Russ did not know existed and which his mother always claimed never existed either. Both men stood over the step a long while before either spoke.\n\nIt was there, with the two objects between them, that Mrs. Vance came out in her coat and told them plainly what she has told no one in thirty years: that she tucks a written note under the pie each night, and has every night since her own mother went into the lake and came back changed, asking the lake to give the town its lost things back. She has never asked it for anything of her own. She said she did not expect the watchers' own losses to be the ones returned, and that she does not know, now, whether the lake is answering her letter or answering them directly, which is a different kind of frightening than the one she started with."
+  },
+  "briefs": [
+    {
+      "headline": "LAKE WATCH, Day 127",
+      "body": "Level steady at 58 by Gerald's string. Water temperature 41°F, four degrees above the air. Clarity: visible to the second rock down, same as Saturday. The sign still reads 7. No new returns at dusk; the usual six gathered at the shore and hummed the held note for eleven minutes, Esmé's count."
+    },
+    {
+      "headline": "Mrs. Vance's Note, Read Aloud at Last",
+      "body": "At Doreen's bakery counter past noon, Mrs. Vance read her standing request to five neighbors who asked to hear it in her own words rather than secondhand: 'Give the town back what it is missing. I will keep feeding you as long as you keep it fair.' Doreen called it the plainest thing anyone has said all winter. Russ said nothing and left before the coffee came."
+    },
+    {
+      "headline": "Esmé Declines to Chart the Photograph",
+      "body": "Dr. Okonkwo examined the photograph of Russ's father at Russ's request, confirmed the paper stock predates any developing shop the county has had in forty years, and declined to write up a finding. 'Some things,' she said, 'are not a symptom.'"
+    }
+  ],
+  "classifieds": [
+    "LOST: one evening's certainty that nothing would come of watching. Last seen Sunday night. Reward: none offered, none expected. — R. Dunmore",
+    "FOUND: a brass key fitting no lock currently in service. Will hang it by the register anyway. — Hank Mossley, Mossley Hardware",
+    "WANTED: someone willing to sit with Mrs. Vance of an evening so she is not reading old letters alone. Apply at The Kettle. — M. Vance, via M. Okonkwo"
+  ],
+  "record": [
+    "Town meeting: none called this week; Doreen says the argument has moved past the point a vote could settle it.",
+    "Gazette lost-and-found: no new sealed letters received."
+  ],
+  "letters": [
+    {
+      "from": "Russ Dunmore, Constable",
+      "body": "I owe Mrs. Vance an apology I haven't worked out how to give yet, on account of I don't know what I'm apologizing for. For watching, or for being wrong about what watching would prove. I'll figure it out. In the meantime the photograph is sitting on my kitchen table and I have looked at it probably forty times since breakfast."
+    },
+    {
+      "from": "Doreen Halloway, Mayor",
+      "body": "Mari's right that it's the plainest thing said all winter, and I'll say the plain thing back: I have known what the lake does since I was younger than Toby, and I have spent forty years keeping this town fed so it wouldn't have to look straight at it. I'm tired of managing it quietly. Marigold, set that table. I'll bring the pie myself if Mrs. Vance will let me."
+    }
+  ]
+}
