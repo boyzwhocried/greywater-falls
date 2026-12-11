@@ -5,13 +5,13 @@
   "founded": 1887,
   "population": 9,
   "season": "Early winter",
-  "dayNumber": 127,
-  "weather": "Cold, 19°F, fog off the water by mid-morning",
+  "dayNumber": 128,
+  "weather": "Cold, 14°F, no wind, the lake unfrozen at the center where by rights it should have skinned over by now",
   "undercurrent": {
-    "level": 60,
+    "level": 72,
     "stage": 3,
-    "phenomenon": "The sequence has begun responding to offerings as well as to Mrs. Vance's asking: Russ left a recovered object rather than waiting for one, and it vanished, the first clean reversal of the pattern's direction.",
-    "note": "The town is edging toward treating the step as a two-way exchange rather than a one-way return, which Doreen half-welcomes and half-fears, since a door that takes gifts is a door that can be asked for more than lost shoes."
+    "phenomenon": "The sequence now takes gifts larger than it returns: Doreen's whole recipe book went to the step and only a single page came back, the first confirmed price the town has paid rather than been paid.",
+    "note": "Doreen's trade has made the exchange legible to everyone at once, which is both relief (it has rules) and dread (the rules cost something real and do not undo). Russ's dissent is visibly cracking; watch for him to cross over, which will leave Doreen without her sharpest opponent and the town without its last check."
   },
   "editor": {
     "slug": "wren-aldercott",
@@ -21,7 +21,7 @@
   "season_arc": {
     "number": 5,
     "premise": "Mrs. Vance has left pie on the step of the green house every night for longer than anyone can say, and every morning it is gone, plate washed and returned. This winter, for the first time, the plate comes back with something on it that wasn't there before: a second, smaller plate, set as if in answer, with a slice already cut and waiting for her. Now the step has begun returning the town's own lost things.",
-    "day_in_season": 18,
+    "day_in_season": 19,
     "target_length": 32,
     "next_premise": "",
     "outline": [

@@ -1,0 +1,44 @@
+{
+  "day": 128,
+  "dateline": "Tuesday, February the 10th",
+  "weather": "Cold, 14°F, no wind, the lake unfrozen at the center where by rights it should have skinned over by now",
+  "stage": 3,
+  "lead": {
+    "headline": "Doreen Closes the Bakery Early, and Leaves the Recipe Book on the Step",
+    "byline": "By Wren Aldercott",
+    "body": "Doreen Halloway closed Halloway's Bakery at two in the afternoon, a thing she has not done on a weekday in the forty-one years she has owned the ovens, and walked the three blocks to the green house carrying her mother's recipe book under one arm like a child she was returning to school. She set it on the step beside the pie plate, did not leave a note, and walked home. She has not said why, though she told this paper plainly that she had decided, and that deciding was the whole of it.\n\nBy morning the book was gone and the plate held, in its place, a single page, loose and unbound: her mother's handwriting, a recipe for the spiced loaf Doreen has baked every Christmas since she was nine and has never once written down, because she did not need to. The rest of the book did not come back. Doreen read the page once at the counter, folded it into her apron pocket, and told Gerald Pith when he asked that she would not be reprinting the lost recipes from memory, not even the loaf, not even for Christmas. She called it a fair trade and would not be moved from the word.\n\nRuss Dunmore, who has spent nine days arguing that nothing should be given to the step at all, stood in the bakery doorway during the telling and said nothing, which several regulars noted was the first time in this whole business he has been the quiet one. Toby Fern logged it as entry twenty: GIVEN, recipe book entire; RETURNED, one page; the first clean asymmetry in his ledger, gift larger than answer, and underlined it twice."
+  },
+  "briefs": [
+    {
+      "headline": "LAKE WATCH, Day 128",
+      "body": "Level steady at 60, temperature 38°F at the surface where it has no business being that warm, clarity high enough to see the bottom at the dock. The sign still reads 7. The returned numbered four at dusk, gathered facing the water as always, Mr. Whiskers among them."
+    },
+    {
+      "headline": "Gerald Files a Second Recommendation",
+      "body": "Gerald Pith's report to the council this week reads, in full: 'Giving changes the given the same as watching changes the watched. Recommend the town stop treating the step like a lost-and-found and start treating it like a neighbor.' He declined to elaborate at the counter, saying the measurement spoke for itself."
+    },
+    {
+      "headline": "Esmé Sits With the Compass a Second Night",
+      "body": "Dr. Okonkwo has not yet returned her father's compass to any drawer. She told this paper only that she is deciding what a thing is owed once it has been given back, and that she does not yet have the chart for it."
+    }
+  ],
+  "classifieds": [
+    "LOST: one recipe book, green cover, mother's hand throughout. Not seeking return. — D. Halloway",
+    "Folding tables, sold at cost, still in good repair. See Mossley Hardware.",
+    "The Kettle now serving the spiced loaf by the slice only, while supplies last and not one slice more. — M. Vance"
+  ],
+  "record": [
+    "Town Council: no meeting scheduled this week, by unanimous informal agreement.",
+    "Library: east alcove closed to new visitors through Thursday for inventory."
+  ],
+  "letters": [
+    {
+      "from": "Russ Dunmore",
+      "body": "I have spent nine days telling this town what it should not give away. I watched Doreen hand over the one thing of her mother's she had left whole, and I had nothing to say to that, which is new for me. I am not apologizing for the stakeout. I am saying I may have been arguing the wrong end of this."
+    },
+    {
+      "from": "Doreen Halloway",
+      "body": "Now. I did not do this for the town, and I did not do it to win an argument with Russ, though I expect some of you will read it that way regardless. I did it because I have been baking that loaf from memory for fifty-five years and I wanted, once, to know what I'd have given up if I never had it at all. I have my answer. I'll take the loaf as I remember it, thank you, same as always."
+    }
+  ]
+}

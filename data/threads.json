@@ -19,7 +19,7 @@
     "id": "answer-plate",
     "text": "Who or what leaves the answer plates, the napkin and the objects for Mrs. Vance on the green house step.",
     "opened_day": 110,
-    "last_touched": 126,
+    "last_touched": 128,
     "status": "advanced",
     "payoff_by": 140,
     "notes": [
@@ -32,7 +32,8 @@
       "Day 122: Day 122: Mrs. Vance reset the plate unprompted and received a folded paper square in return, the first answer-object withheld from public view, suggesting the sequence may now be speaking to her alone rather than through her to the town.",
       "Day 123: Day 123: Mrs. Vance's folded paper square remains unopened and unread aloud even through a meeting that argued directly about the step; the fuse moved sideways instead of forward.",
       "Day 124: Day 124: the overnight watch produced no sighting but a reversal: the watchers' own lost things appeared, proving the sequence responds to who is paying attention rather than simply to Mrs. Vance's pie.",
-      "Day 126: Day 126: Russ left his returned compass on the step overnight as an offering rather than keeping it; by morning it was gone and the plate was merely eaten clean, the first object the sequence has taken rather than given, suggesting the asking runs both directions."
+      "Day 126: Day 126: Russ left his returned compass on the step overnight as an offering rather than keeping it; by morning it was gone and the plate was merely eaten clean, the first object the sequence has taken rather than given, suggesting the asking runs both directions.",
+      "Day 128: Day 128: The step took Doreen's entire recipe book and returned only a single page, establishing that gifts can be unequally answered, the first confirmed price rather than a trade in kind."
     ]
   },
   {
@@ -74,7 +75,7 @@
     "id": "gives-back-in-spring",
     "text": "Agnes's law: the lake takes in the autumn and gives back in the spring. What exactly will it give back this spring, and what has it taken that the town has not yet counted?",
     "opened_day": 6,
-    "last_touched": 126,
+    "last_touched": 128,
     "status": "advanced",
     "payoff_by": 180,
     "notes": [
@@ -84,7 +85,16 @@
       "Day 119: Day 119: Russ's brother's shoe, the oldest grief returned yet, suggests the lake's ledger of the uncounted runs back decades before this season's objects began, not just within it.",
       "Day 123: Day 123: the town's quarrel over watching versus trusting hardened into two named factions with no vote, deepening the question of what accommodation will cost before spring.",
       "Day 124: Day 124: the lake's return has started answering specific watchers rather than the town generally, narrowing what 'giving back' might mean come spring.",
-      "Day 126: Day 126: Mrs. Vance states an empty, licked-clean plate after a true gift is itself the first answer she recognizes as answering her and not merely echoing her, narrowing what 'giving back' might mean toward reciprocity rather than return."
+      "Day 126: Day 126: Mrs. Vance states an empty, licked-clean plate after a true gift is itself the first answer she recognizes as answering her and not merely echoing her, narrowing what 'giving back' might mean toward reciprocity rather than return.",
+      "Day 128: Day 128: Doreen's loss reframes the pattern again: the step does not simply return what's lost, it can keep the greater part of what's given, narrowing what 'giving back' might cost the givers."
     ]
+  },
+  {
+    "id": "doreen-recipe-loss",
+    "text": "Whether the rest of Doreen's mother's recipe book will ever surface, and what it would mean if it does not.",
+    "opened_day": 128,
+    "last_touched": 128,
+    "status": "open",
+    "payoff_by": 140
   }
 ]
