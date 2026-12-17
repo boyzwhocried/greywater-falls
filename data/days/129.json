@@ -1,0 +1,45 @@
+{
+  "day": 129,
+  "dateline": "Wednesday, February the 11th",
+  "weather": "Cold, 11°F, still no wind, a skin of ice finally forming at the lake's edges though the center stays dark and open",
+  "stage": 3,
+  "lead": {
+    "headline": "Russ Dunmore Gives Up the Badge Rather Than the Question",
+    "byline": "By Wren Aldercott",
+    "body": "Russ Dunmore walked into the council office at nine yesterday morning, set his constable's badge on Doreen Halloway's desk, and asked to be relieved of the post effective immediately. He gave no public reason beyond a single sentence, delivered flat: he could not keep enforcing a law that treated the green house step as nothing when he no longer believed it was nothing, and he would not wear the badge to say otherwise. Doreen did not accept the resignation on the spot. She asked him to sit down, and by all accounts he did, for the better part of an hour, and whatever passed between them neither has repeated.\n\nBy afternoon Russ had done something no one asked of him: he carried his father's gun case, the one he inherited at seventeen and has kept locked in the cruiser's trunk since he pinned on the badge, to the green house step and left it there unopened beside the pie plate. He did not wait to see what, if anything, came back. Mrs. Vance found it at dusk, brought it inside without comment, and by morning the step held nothing in its place at all, not a page, not a note, not a plate. The exchange, for the first time since the sequence began, gave back nothing whatsoever.\n\nGerald Pith, asked at the counter what an empty answer meant this time, said only that a nonresponse is still a response if you've been keeping score, and that he intended to keep keeping it. Doreen has not named a replacement constable. The council office door was locked by six, and the badge, this paper is told, is still on her desk."
+  },
+  "briefs": [
+    {
+      "headline": "LAKE WATCH, Day 129",
+      "body": "Level steady at the center, surface temperature 39°F, clarity unchanged from last week. Welcome sign still reads 7. Census, unofficially, holds at 9. No new returned animals reported at dusk; the usual four held the shore and faced the water as always."
+    },
+    {
+      "headline": "Council Office Locked Early, No Replacement Named",
+      "body": "Doreen Halloway closed the council office at six o'clock Tuesday, declining to say whether she has asked anyone to take up the constable's post. Hank Mossley was seen on the office steps for twenty minutes after closing and left without going in."
+    },
+    {
+      "headline": "Toby's Ledger Adds a Column It Didn't Want",
+      "body": "Toby Fern logged entry twenty-one as GIVEN: badge (symbolic), gun case (literal); RETURNED: nothing. He has titled the new column, simply, ZERO, and says he hopes he doesn't need a second entry in it."
+    }
+  ],
+  "classifieds": [
+    "WANTED: temporary coverage for town constable duties. Apply council office. No experience with the lake required, though it may help. — D. Halloway, Mayor",
+    "FOUND: one gun case, contents undisclosed, now in Marigold Vance's keeping until claimed. — M. Vance",
+    "FOR SALE: folding tables, lightly used, bake-sale sturdy. Ask Hank.",
+    "LOST: my certainty, last seen Thursday. Reward: none, I no longer need it back. — R. Dunmore"
+  ],
+  "record": [
+    "Constable R. Dunmore tendered resignation, pending.",
+    "Council office hours suspended until further notice."
+  ],
+  "letters": [
+    {
+      "from": "Russ Dunmore",
+      "body": "I spent nine days telling this town the step was nothing and ought to be left alone, and I was wrong about the second part if not the first. I don't know what it is. I know what it costs, now, because I paid something myself and got silence for it, which Doreen tells me was never a punishment, only an answer in its own kind. I'm not sorry I gave it up. I'm not sure what I am instead. Mind the counter, Mari. I'll be in for coffee same as always, just without the belt."
+    },
+    {
+      "from": "Marigold Vance",
+      "body": "Russ left the case with me because he said his own house didn't feel right holding it anymore, and I understand that better than I'd like to. I'm not opening it and I'm not asking him to explain. Come by if you want to sit with someone who isn't going to make you account for yourself. Coffee's on, like always."
+    }
+  ]
+}

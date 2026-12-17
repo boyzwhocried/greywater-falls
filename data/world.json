@@ -5,13 +5,13 @@
   "founded": 1887,
   "population": 9,
   "season": "Early winter",
-  "dayNumber": 128,
-  "weather": "Cold, 14°F, no wind, the lake unfrozen at the center where by rights it should have skinned over by now",
+  "dayNumber": 129,
+  "weather": "Cold, 11°F, still no wind, a skin of ice finally forming at the lake's edges though the center stays dark and open",
   "undercurrent": {
-    "level": 72,
+    "level": 76,
     "stage": 3,
-    "phenomenon": "The sequence now takes gifts larger than it returns: Doreen's whole recipe book went to the step and only a single page came back, the first confirmed price the town has paid rather than been paid.",
-    "note": "Doreen's trade has made the exchange legible to everyone at once, which is both relief (it has rules) and dread (the rules cost something real and do not undo). Russ's dissent is visibly cracking; watch for him to cross over, which will leave Doreen without her sharpest opponent and the town without its last check."
+    "phenomenon": "The sequence has begun answering some gifts with nothing at all, and the town is learning that silence is itself inside the ledger, not outside it.",
+    "note": "Russ's crossing is complete and costs the town its last institutional skeptic; the badge sits unclaimed, which is its own kind of vacancy. Watch whether anyone steps into the constable role at all, or whether the town quietly decides it doesn't need one anymore."
   },
   "editor": {
     "slug": "wren-aldercott",
@@ -20,8 +20,8 @@
   },
   "season_arc": {
     "number": 5,
-    "premise": "Mrs. Vance has left pie on the step of the green house every night for longer than anyone can say, and every morning it is gone, plate washed and returned. This winter, for the first time, the plate comes back with something on it that wasn't there before: a second, smaller plate, set as if in answer, with a slice already cut and waiting for her. Now the step has begun returning the town's own lost things.",
-    "day_in_season": 19,
+    "premise": "Mrs. Vance has left pie on the step of the green house every night for longer than anyone can say, and every morning it is gone, plate washed and returned. This winter, for the first time, the plate comes back with something on it that wasn't there before: a second, smaller plate, set as if in answer, with a slice already cut and waiting for her. Now the step has begun returning the town's own lost things, and taking more than it gives.",
+    "day_in_season": 20,
     "target_length": 32,
     "next_premise": "",
     "outline": [
