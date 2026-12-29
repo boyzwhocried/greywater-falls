@@ -1,0 +1,49 @@
+{
+  "day": 130,
+  "dateline": "Thursday, February the 12th",
+  "weather": "Cold, 9°F, the ice at the lake's edge thick enough to stand on, though no one has tried",
+  "stage": 3,
+  "lead": {
+    "headline": "Agnes Crewe Breaks Her Retirement to Say What the Town Is Actually Arguing About",
+    "byline": "By Wren Aldercott",
+    "body": "Agnes Crewe, who declared herself retired from riddles back in October, stood up at the Kettle counter yesterday morning, uninvited, and spoke for nearly a full minute without stopping, which this paper is reliably told has not happened since the week the lake first went quiet. She said the town has spent twenty days asking what the step wants, when the step has never once asked the town anything. She said: 'You are not being charged. You are being asked to notice what you're willing to lose for what you want back. That was always the whole arithmetic. Russ gave his father's case and got silence, and he is the only one of you who has understood the silence correctly.' Then she sat back down and asked Marigold for more coffee, and would not be drawn further.\n\nThe room, by several accounts, did not know what to do with itself. Doreen set down her cup. Gerald wrote something in his notebook and underlined it twice. Hank, who had come in only for a coffee before his shift, stood by the door the whole time and left without finishing it.\n\nThe effect was immediate and specific: by evening, Doreen Halloway had walked to the green house alone, without ceremony, and left behind her bakery's lease, the paper itself, folded once, under a loaf she did not slice. She told no one beforehand. This morning the lease was gone and in its place was a single key that fits no lock anyone in town has been able to identify, brass, old, and warm to the touch according to Mrs. Vance, who would not say for how long she held it before setting it down."
+  },
+  "briefs": [
+    {
+      "headline": "LAKE WATCH, Day 130",
+      "body": "Undercurrent reading 81, stage 3. Water 34°F at the center, 31°F at the iced margins. Clarity: glass-still, bottom visible to eleven feet for the first time this season. The welcome sign still reads 7. The returned gathered at dusk, eleven now by Toby's count, facing the dark water, humming low."
+    },
+    {
+      "headline": "Doreen's Lease, Accounted For Differently Than Expected",
+      "body": "The bakery's lease, offered to the green house step last night, did not come back. In its place: a brass key of no known provenance. Doreen has not said what she believes it opens, only that she intends to find out before she tells anyone to stop looking."
+    },
+    {
+      "headline": "Toby's Ledger: Entry Twenty-One, First Trade of a Document for an Object",
+      "body": "Toby Fern logged last night's exchange under a new heading, DEED, noting that the sequence has now taken something legal rather than merely personal, and that no one has yet asked what happens to a bakery whose lease belongs to no one."
+    },
+    {
+      "headline": "Council Office Reopens, Briefly, Without a Constable",
+      "body": "Doreen unlocked the council office at eight this morning for an hour to post a notice that the badge remains unclaimed and the town is, for now, keeping its own peace. She relocked it by nine and went to the green house instead."
+    }
+  ],
+  "classifieds": [
+    "LOST: one bakery lease, county-filed, Halloway's, replaced without consent by a brass key fitting no known lock. Finder keep the coffee, return the explanation.",
+    "FOR SALE: folding tables, three, cheap, ask Hank. Not used since the last meeting nobody voted at.",
+    "WANTED: anyone willing to wear a badge that no longer means what it used to. Apply nowhere in particular.",
+    "FOUND: eleven returned animals at the shore, dusk, facing the water. Not lost. Not claimed either."
+  ],
+  "record": [
+    "Water temperature, lake center: 34°F, margin: 31°F, rising 1 degree per week against the season.",
+    "Welcome sign: 7. Census: 9. Returned at dusk: 11."
+  ],
+  "letters": [
+    {
+      "from": "Doreen Halloway",
+      "body": "I have run that bakery thirty years on my mother's dough and my own stubbornness, and I will tell you plainly: I did not leave the lease because I was ready to lose it. I left it because Agnes was right and I was tired of being the only one in town who understood the arithmetic and refused to do the sum. I don't know what the key opens. I intend to find out before anyone asks me to feel bad about it."
+    },
+    {
+      "from": "Hank Mossley",
+      "body": "I didn't stay for the coffee. I'm not going to pretend I did. I've seen one thing this season I can't file anywhere and now Agnes has gone and said the quiet part at the counter where everybody could hear it. I don't know what I'm supposed to do with a town that's decided to agree with her. Somebody ought to still be asking questions. I'm electing myself, unofficially, until somebody minds."
+    }
+  ]
+}
