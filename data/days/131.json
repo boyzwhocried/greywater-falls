@@ -1,0 +1,44 @@
+{
+  "day": 131,
+  "dateline": "Friday, February the 13th",
+  "weather": "Cold, 6°F, the ice thick enough now that Toby walked six feet onto it before Esmé called him back",
+  "stage": 3,
+  "lead": {
+    "headline": "Doreen Halloway Finds the Lease Has No County Record to Recover",
+    "byline": "By Wren Aldercott",
+    "body": "Doreen Halloway drove to the county clerk's office in Millbrook yesterday morning with the brass key in her coat pocket and a plan, she told this paper beforehand, to have the bakery's lease reissued from the filed copy while she worked out what had actually become of the original. The clerk pulled the property file for 14 Elm Street and found it empty. Not missing a page, not misfiled: the folder that should have held Halloway's Bakery's lease, renewed every five years since 1987, contained a single yellowed receipt for a filing fee and nothing else, and the clerk could find no record in the county database that the document had ever been entered at all.\n\nDoreen did not argue with the clerk, by her own account. She asked if she could sit down for a minute, was given a chair, and sat in it. She drove home without the key, which she says she left it in the glovebox rather than carry it back through her own front door. Gerald, who rode along at her invitation to witness the filing in an official capacity he no longer technically holds, wrote two full pages in his notebook and told this reporter only that the numbers matched what he expected and declined to say which numbers.\n\nThe bakery opened on schedule this morning. Doreen stood at the counter in her apron as always, took the morning's first order from Hank, and made change from the till as if nothing about the building under her feet had altered. When a customer asked, lightly, whether she owned the place these days, she said, 'I work here,' and did not elaborate, and rang up his coffee."
+  },
+  "briefs": [
+    {
+      "headline": "LAKE WATCH, Day 131",
+      "body": "Level holds at 81, stage 3. Temperature 6°F, the lowest recorded this season. Water at the shore clear to a hand's depth below the ice, murky beyond it. Welcome sign still reads 7. The returned gathered at dusk as usual, three dogs and Hank's old tin soldier, which Toby reports now sits upright facing the water along with the animals, the first object to take up the posture."
+    },
+    {
+      "headline": "Toby's Ledger: Entry Twenty-Two Logged Under a New Heading, NO RECORD",
+      "body": "Toby Fern has added a seventh column to his notebook, headed NO RECORD, after confirming with Doreen that the county has no file of the lease at all, meaning the entry now reads not as an object taken but as a document that may never have existed anywhere but in the town's own keeping. 'That's worse,' he told this paper. 'A thing you lose, you can miss. A thing that was never filed, you can't even prove you had.'"
+    },
+    {
+      "headline": "Council Office Remains Unstaffed; Clerk's Hours Posted by Hand",
+      "body": "With the constable's post still vacant and the mayor's legal footing on her own building now in question, the council office has posted its hours on a hand-lettered card taped inside the glass: Tuesdays and Fridays, or knock. No business was conducted there yesterday."
+    }
+  ],
+  "classifieds": [
+    "LOST: one brass key, fits no known lock, last seen in a glovebox on Elm Street. Reward: none offered, none expected. — D.H.",
+    "FOR SALE: folding tables, never unfolded this winter, ask Hank at the hardware store.",
+    "NOTICE: The Kettle will hold a table open all week for anyone who wants to sit without talking. No charge. — M.V."
+  ],
+  "record": [
+    "County property file for 14 Elm Street: examined, found to contain one (1) filing-fee receipt, dated 1987, and no lease instrument.",
+    "Welcome sign count: 7. Census count: 9. No change."
+  ],
+  "letters": [
+    {
+      "from": "Doreen Halloway",
+      "body": "I want it on the record, Wren, since you'll print the record whether I want it or not: I did not lose the lease. I gave it away knowing full well what giving things away to that step has cost other people. What I did not expect was to learn the county never had it either, as though the paper only existed the nights I could put my hand on it. I don't have a tidy way to say what that does to a person. I'll be at the counter tomorrow regardless. Somebody has to make the bread."
+    },
+    {
+      "from": "Gerald Pith",
+      "body": "For the record, since Doreen won't say it: the filing fee receipt is dated the same week her mother first went into the lake and came back. I am not saying what that means. I am saying I noticed it, and I wrote it down, and now so have you."
+    }
+  ]
+}

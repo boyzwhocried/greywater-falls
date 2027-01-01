@@ -5,13 +5,13 @@
   "founded": 1887,
   "population": 9,
   "season": "Early winter",
-  "dayNumber": 130,
-  "weather": "Cold, 9°F, the ice at the lake's edge thick enough to stand on, though no one has tried",
+  "dayNumber": 131,
+  "weather": "Cold, 6°F, the ice thick enough now that Toby walked six feet onto it before Esmé called him back",
   "undercurrent": {
-    "level": 81,
+    "level": 85,
     "stage": 3,
-    "phenomenon": "The sequence has moved from private grief to civic substance, taking a legal document rather than an object, and the town is beginning to understand the exchange has no ceiling it has yet found.",
-    "note": "Doreen's offering of the lease is the clearest sign yet that the price is escalating past personal object into the town's actual infrastructure. Watch whether anyone tries to get the lease back through ordinary channels (the county, a lawyer) and what that collides with. The key is a genuine new object with no resolution assigned yet; it should matter again before the coda."
+    "phenomenon": "The sequence's price has escalated past an object that can be lost to a document the town cannot even prove existed in ordinary record, meaning the exchange now reaches backward to erase provenance as well as forward to take possession.",
+    "note": "Gerald's noticed date-match (the filing-fee receipt and Doreen's mother's first return) is a live thread Wren has now printed in a letter rather than her own voice, giving the town plausible deniability while planting it permanently in the record. Watch whether Doreen or Agnes addresses it directly, or whether it's left to sit, unconfirmed, the way Agnes's own secret has sat for seventy years."
   },
   "editor": {
     "slug": "wren-aldercott",
@@ -21,7 +21,7 @@
   "season_arc": {
     "number": 5,
     "premise": "Mrs. Vance has left pie on the step of the green house every night for longer than anyone can say, and every morning it is gone, plate washed and returned. This winter, for the first time, the plate comes back with something on it that wasn't there before: a second, smaller plate, set as if in answer, with a slice already cut and waiting for her. Now the step has begun returning the town's own lost things, and taking more than it gives.",
-    "day_in_season": 21,
+    "day_in_season": 22,
     "target_length": 32,
     "next_premise": "",
     "outline": [
