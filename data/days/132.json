@@ -1,0 +1,44 @@
+{
+  "day": 132,
+  "dateline": "Saturday, February the 14th",
+  "weather": "Cold, 9°F, fog sitting low over the water since dawn",
+  "stage": 3,
+  "lead": {
+    "headline": "Gerald Pith Offers His Life's Notebooks, and Loses His Own Byline With Them",
+    "byline": "By Wren Aldercott",
+    "body": "Gerald Pith carried forty-four years of postal-route notebooks to the green house step on Thursday night, the same notebooks in which he has logged, since October, the lake's rising waterline with a stick and a length of knotted string. He set them on the step under a brick, he told this reporter, 'to settle what's owed, since nobody else seems willing to name a figure.' By morning the notebooks were gone. The plate beside them held pie, eaten, and nothing else.\n\nWhat the town did not learn until yesterday afternoon is where the rest of the payment came due. This reporter, checking a decade-old column for an unrelated item, found Gerald's byline absent from three separate editions in the Gazette's own bound archive, editions this reporter remembers typesetting, with his name on them, at the time. The columns themselves remain. The name attached to them does not. No other byline in the archive shows the same gap.\n\nGerald took the news standing at Doreen's counter, where he had gone for coffee and stayed to hear Doreen tell him, without softening it, that what the step takes does not come back partial or under a different name. 'You don't get a receipt,' she said. 'I didn't either.' Gerald wrote nothing down. He did not, this reporter noted, reach for a notebook at all, because there was none left in his coat to reach for."
+  },
+  "briefs": [
+    {
+      "headline": "LAKE WATCH, Day 132",
+      "body": "Level 91, stage 3. Water temperature 44°F, clarity still glass-still under the fog. The welcome sign holds at 7. No new returned gather at dusk tonight; the regulars who do stood longer than usual, facing the water, before turning back toward town."
+    },
+    {
+      "headline": "Toby's Ledger: Entry Twenty-Three Names an Institution, Not a Person",
+      "body": "Toby Fern's NO RECORD column gained its first entry naming the Gazette rather than a resident as the party who lost something, a distinction he says he had to sit with for an hour before writing it down at all."
+    },
+    {
+      "headline": "Council Office Still Unstaffed; Clerk's Hand-Posted Hours Unchanged",
+      "body": "The constable's post remains vacant eight days on. The clerk's office continues operating on hand-lettered hours taped to the glass, which nobody has proposed replacing with anything official."
+    }
+  ],
+  "classifieds": [
+    "LOST: One coffee thermos, green, left at the lake road turnoff Tuesday. If found, please just drink it, Gerald says, no need to return it to him specifically.",
+    "WANTED: Someone willing to staff the council office three mornings a week, no experience with the green house step required or, frankly, useful.",
+    "FOUND: A child's mitten, single, blue, on the library steps. Calloway is holding it behind the desk, no questions asked yet."
+  ],
+  "record": [
+    "Births, deaths, marriages: none reported.",
+    "Bound archive audit: Wren Aldercott has begun a quiet, unannounced check of back issues for further gaps; results, if any, will be printed when confirmed, not before."
+  ],
+  "letters": [
+    {
+      "from": "Gerald Pith",
+      "body": "I want it on record, plainly, that I don't regret leaving the notebooks. I measured that water forty-four years waiting to be believed and the believing came cheaper than I expected. What I didn't expect was the bill to come out of Wren's files instead of mine. That seems a strange place to send a debt. I'd like someone to explain the accounting to me sometime, if anyone ever works out whose job that is."
+    },
+    {
+      "from": "Doreen Halloway",
+      "body": "To whoever still thinks there's a version of this where you get your thing back whole: there isn't, and I'd rather a friend learn that from me over coffee than from an empty folder alone, which is how I learned it. Gerald didn't cry in my bakery and I didn't make him. We drank our coffee and that was the whole comfort on offer. It was enough for one morning."
+    }
+  ]
+}

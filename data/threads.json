@@ -77,7 +77,7 @@
     "id": "gives-back-in-spring",
     "text": "Agnes's law: the lake takes in the autumn and gives back in the spring. What exactly will it give back this spring, and what has it taken that the town has not yet counted?",
     "opened_day": 6,
-    "last_touched": 131,
+    "last_touched": 132,
     "status": "advanced",
     "payoff_by": 180,
     "notes": [
@@ -91,19 +91,21 @@
       "Day 128: Day 128: Doreen's loss reframes the pattern again: the step does not simply return what's lost, it can keep the greater part of what's given, narrowing what 'giving back' might cost the givers.",
       "Day 129: Day 129: A second zero-return trade (after Doreen's book) suggests the lake's ledger has its own asymmetric logic that the town is only now learning to read, not yet to predict.",
       "Day 130: Day 130: Agnes names the exchange's underlying arithmetic aloud in public for the first time, framing every trade this season as a question of what the town is willing to lose, not a demand being made of it.",
-      "Day 131: Day 131: Gerald surfaces a concrete date-match between the lease's filing receipt and Doreen's mother's historical return, the clearest evidence yet of the lake's arithmetic touching the town's actual records."
+      "Day 131: Day 131: Gerald surfaces a concrete date-match between the lease's filing receipt and Doreen's mother's historical return, the clearest evidence yet of the lake's arithmetic touching the town's actual records.",
+      "Day 132: Day 132: Gerald's own notebooks, the instrument of his measuring, become the exchange's latest payment, and the erasure reaches into the Gazette's bound archive rather than county or personal record alone."
     ]
   },
   {
     "id": "doreen-recipe-loss",
     "text": "Whether the rest of Doreen's mother's recipe book will ever surface, and what it would mean if it does not.",
     "opened_day": 128,
-    "last_touched": 131,
+    "last_touched": 132,
     "status": "advanced",
     "payoff_by": 140,
     "notes": [
       "Day 130: Day 130: Doreen escalates past the recipe book, offering the bakery's actual lease and receiving an unidentified brass key in return, raising the stakes of what the sequence will take from personal grief to civic substance.",
-      "Day 131: Day 131: The lease, offered after the recipe book, is found to have no county record at all, meaning the exchange now erases provenance, not just possession."
+      "Day 131: Day 131: The lease, offered after the recipe book, is found to have no county record at all, meaning the exchange now erases provenance, not just possession.",
+      "Day 132: Day 132: Doreen tells Gerald plainly that the book is not coming back in any form, not even as a receipt, closing the question she'd left open on Day 131."
     ]
   }
 ]

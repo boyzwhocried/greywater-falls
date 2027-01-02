@@ -5,13 +5,13 @@
   "founded": 1887,
   "population": 9,
   "season": "Early winter",
-  "dayNumber": 131,
-  "weather": "Cold, 6°F, the ice thick enough now that Toby walked six feet onto it before Esmé called him back",
+  "dayNumber": 132,
+  "weather": "Cold, 9°F, fog sitting low over the water since dawn",
   "undercurrent": {
-    "level": 85,
+    "level": 91,
     "stage": 3,
-    "phenomenon": "The sequence's price has escalated past an object that can be lost to a document the town cannot even prove existed in ordinary record, meaning the exchange now reaches backward to erase provenance as well as forward to take possession.",
-    "note": "Gerald's noticed date-match (the filing-fee receipt and Doreen's mother's first return) is a live thread Wren has now printed in a letter rather than her own voice, giving the town plausible deniability while planting it permanently in the record. Watch whether Doreen or Agnes addresses it directly, or whether it's left to sit, unconfirmed, the way Agnes's own secret has sat for seventy years."
+    "phenomenon": "The exchange now reaches into records the town itself keeps, not just county files, meaning even the Gazette's own archive is no longer a reliable witness to what has and hasn't happened.",
+    "note": "Wren found the gap by accident, cross-checking Gerald's byline for a retrospective she was never going to run. She has not told him which year. She is deciding whether that is mercy or cowardice."
   },
   "editor": {
     "slug": "wren-aldercott",
@@ -21,7 +21,7 @@
   "season_arc": {
     "number": 5,
     "premise": "Mrs. Vance has left pie on the step of the green house every night for longer than anyone can say, and every morning it is gone, plate washed and returned. This winter, for the first time, the plate comes back with something on it that wasn't there before: a second, smaller plate, set as if in answer, with a slice already cut and waiting for her. Now the step has begun returning the town's own lost things, and taking more than it gives.",
-    "day_in_season": 22,
+    "day_in_season": 23,
     "target_length": 32,
     "next_premise": "",
     "outline": [
